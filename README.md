@@ -74,9 +74,6 @@ An interactive 3D city built from public GitHub repository data, with a searchab
 </picture>
 
 <p align="center">
-  <a href="https://user-badge.committers.top/uzbekistan/RahimovShaxriyor">
-    <img src="https://user-badge.committers.top/uzbekistan/RahimovShaxriyor.svg" alt="committers.top rank in Uzbekistan">
-  </a>
 </p>
 
 [Contribution history](https://github.com/RahimovShaxriyor?tab=overview) · [Data sources & definitions](docs/activity.md)
